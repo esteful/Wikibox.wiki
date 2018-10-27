@@ -1,3 +1,0 @@
-*Osagaiak
-*Jarraibideak
-
