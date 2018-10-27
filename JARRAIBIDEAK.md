@@ -21,6 +21,9 @@ Printer Properties/ Job Options / Characters per inch:14.5
 ## Botoia prestatu
 Kable baten bidez konektatu interruptorea eta pin-13 GPIO-tik (General Purpose Input Output) RPian. Pausu honetan estainadorea beharko da. 
 
+##Interruptorea prestatu
+(Atal hau falta da)
+
 ## Python script-a prestatu
 Textu editore batean (nano) [script hau](https://github.com/esteful/Wikibox/blob/master/wikibox.py) kopiatu edo zuzenan wikibox.py gorde ondorengo direktorioan. 
 
@@ -36,6 +39,7 @@ Hasieratik ejekutatzeko: /etc/rc.local artxiboan honako lerroa idatzi
 ````
 ## RPi-ra konektatu ssh bidez eta interneteko konexioa konfiguratu
 Terminaletik 
+(pasahitza nola konfiguratu falta da)
 ````
 ssh pi@192.168.1.220 
 password: my_password 
@@ -51,6 +55,11 @@ list_networks
 Hemengo tutorial hauek jarraitu daitezke:
 * [Tutoriala](http://codefoster.com/pi-wifi/ ) (Honekin nahikoa da)
 * [Tutorial luzeagoa](https://wiki.archlinux.org/index.php/WPA_supplicant) (bertsio luzeago bat)
+
+###Beste batzuk
+````
+ps aux| grep wikibox.py
+````
 
 
 
