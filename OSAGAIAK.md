@@ -1,6 +1,6 @@
 # Wikibox proiektua gauzatzeko jarraibideak: 
 
-##Zertan datza?
+## Zertan datza?
 https://twitter.com/ardiluzu/status/1055838429127327746 
 
 ## Osagaiak
