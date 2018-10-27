@@ -40,6 +40,13 @@ Terminaletik
 ssh pi@192.168.1.220 
 password: my_password 
 pi@raspberrypi:~ $ wpa_cli
+scan
+scan_results
+set_network 0 ssid "sarearen_izena"
+set_network 0 psk "sarearen_pasahitza"
+select_network 0
+save_config
+list_networks
 ````
 Hemengo tutorial hauek jarraitu daitezke:
 * [Tutoriala](http://codefoster.com/pi-wifi/ ) (Honekin nahikoa da)
