@@ -4,6 +4,54 @@
 * Raspbian-eko artxiboak txartelan gorde eta RPian sartu, piztu eta instalatu agertuko diren urratsak jarraituz. 
 * Behin Raspbian instalatuta, RPi-a internetera konektatu, WIFI bidez edo Ethernet bidez (horretarako IP finko bat jartzea komeni da).  
 * Driverrak deskargatu RPi-an bertan [tutorial hau jarraituz](http://scruss.com/blog/2015/07/12/thermal-printer-driver-for-cups-linux-and-raspberry-pi-zj-58/:).
+````
+sudo apt-get install libcups2-dev libcupsimage2-dev git 
+build-essential cups system-config-printer 
+git clone https://github.com/klirichek/zj-58.git
+cd zj-58/
+make
+sudo ./install
+````
+* Imprimagailua konfiguratu CUPS (common Unix printing system) interfazearen bidez.
+Letraren tamaina aldatzea komeni da, linea bakoitzean letra gehiago sartzeko. 
+Raspbian-en:
+````
+Printer Properties/ Job Options / Characters per inch:14.5 
+````
+## Botoia prestatu
+Kable baten bidez konektatu interruptorea eta pin-13 GPIO-tik (General Purpose Input Output) RPian. Pausu honetan estainadorea beharko da. 
+
+## Python script-a prestatu
+Textu editore batean (nano) [script hau](https://github.com/esteful/Wikibox/blob/master/wikibox.py) kopiatu edo zuzenan wikibox.py gorde ondorengo direktorioan. 
+
+````
+RPi: home/pi
+````
+
+### Konfiguratu hasieratik ejekutatzeko
+Hasieratik ejekutatzeko: /etc/rc.local artxiboan honako lerroa idatzi
+
+````
+/path_to_program/wikibox.py &
+````
+## RPi-ra konektatu ssh bidez eta interneteko konexioa konfiguratu
+Terminaletik 
+````
+ssh pi@192.168.1.220 
+password: my_password 
+pi@raspberrypi:~ $ wpa_cli
+````
+Hemengo tutorial hauek jarraitu daitezke:
+* [Tutoriala](http://codefoster.com/pi-wifi/ ) (Honekin nahikoa da)
+* [Tutorial luzeagoa](https://wiki.archlinux.org/index.php/WPA_supplicant) (bertsio luzeago bat)
+
+
+
+
+
+
+
+
 
 
    
