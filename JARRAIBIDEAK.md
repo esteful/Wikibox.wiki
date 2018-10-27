@@ -56,9 +56,15 @@ Hemengo tutorial hauek jarraitu daitezke:
 * [Tutoriala](http://codefoster.com/pi-wifi/ ) (Honekin nahikoa da)
 * [Tutorial luzeagoa](https://wiki.archlinux.org/index.php/WPA_supplicant) (bertsio luzeago bat)
 
-###Beste batzuk
+###Frogak egiteko reboot egin gabe
+Prozesua topatu
 ````
-ps aux| grep wikibox.py
+ps aux | grep wikibox.py
+````
+Lista bat irtengo da, hortik dagokion ID-a hartu eta
+
+````
+sudo kill "id_zenbakia"
 ````
 
 
