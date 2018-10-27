@@ -38,7 +38,7 @@ Hasieratik ejekutatzeko: /etc/rc.local artxiboan honako lerroa idatzi
 /path_to_program/wikibox.py &
 ````
 ## RPi-ra konektatu ssh bidez eta interneteko konexioa konfiguratu
-Terminaletik 
+Terminaletik (wifia deskonektatu konfliktoan ez sartzeko ethernetarekin)
 (pasahitza nola konfiguratu falta da)
 ````
 ssh pi@192.168.1.220 
@@ -56,6 +56,14 @@ Hemengo tutorial hauek jarraitu daitezke:
 * [Tutoriala](http://codefoster.com/pi-wifi/ ) (Honekin nahikoa da)
 * [Tutorial luzeagoa](https://wiki.archlinux.org/index.php/WPA_supplicant) (bertsio luzeago bat)
 
+###Wifi bidez konektatu RPira
+Behin RPi-a internetera konektatua dagoela bertara wifi bidez konektatu gaitezke. 
+Horretarako ip-a topatu behar dugu lehengo
+````
+ifconfig
+````
+(hau falta da)
+
 ###Frogak egiteko reboot egin gabe
 Prozesua topatu
 ````
@@ -65,7 +73,10 @@ Lista bat irtengo da, hortik dagokion ID-a hartu eta
 
 ````
 sudo kill "id_zenbakia"
+python3 wikibox.py
 ````
+Orduan sistema abiarazi egin behar da. 
+
 
 
 
